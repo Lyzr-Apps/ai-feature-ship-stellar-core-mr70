@@ -1,0 +1,260 @@
+{
+  "agent_name": "Execution Plan Coordinator",
+  "agent_id": "699738084311691865b2dc10",
+  "description": "Coordinates three specialized sub-agents, distributes the feature brief context to each, and aggregates their outputs into a single unified execution plan document",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "plan_title": "string",
+    "feature_summary": "string",
+    "technical_implementation": {
+      "architecture_decisions": [
+        {
+          "decision": "string",
+          "pattern": "string",
+          "justification": "string"
+        }
+      ],
+      "component_breakdown": [
+        {
+          "name": "string",
+          "description": "string",
+          "complexity": "string"
+        }
+      ],
+      "api_design": [
+        {
+          "method": "string",
+          "path": "string",
+          "purpose": "string"
+        }
+      ],
+      "data_model": [
+        {
+          "entity": "string",
+          "attributes": "string",
+          "relationships": "string"
+        }
+      ],
+      "integration_points": [
+        {
+          "system": "string",
+          "purpose": "string",
+          "approach": "string"
+        }
+      ],
+      "implementation_sequence": [
+        {
+          "step_number": "number",
+          "title": "string",
+          "description": "string",
+          "dependencies": "string"
+        }
+      ]
+    },
+    "timeline_milestones": {
+      "phases": [
+        {
+          "phase_name": "string",
+          "duration_weeks": "number",
+          "key_deliverables": "string",
+          "dependencies": "string"
+        }
+      ],
+      "sprint_breakdown": [
+        {
+          "sprint_number": "number",
+          "duration_weeks": "number",
+          "goals": "string",
+          "deliverables": "string"
+        }
+      ],
+      "milestones": [
+        {
+          "milestone_name": "string",
+          "target_week": "number",
+          "success_criteria": "string",
+          "status": "string"
+        }
+      ],
+      "resource_allocation": [
+        {
+          "role": "string",
+          "count": "number",
+          "utilization": "string",
+          "responsibilities": "string"
+        }
+      ],
+      "critical_path": [
+        {
+          "task": "string",
+          "duration_weeks": "number",
+          "depends_on": "string"
+        }
+      ],
+      "buffer_recommendations": [
+        {
+          "area": "string",
+          "risk_level": "string",
+          "buffer_weeks": "number",
+          "reason": "string"
+        }
+      ]
+    },
+    "risk_management": {
+      "risks": [
+        {
+          "title": "string",
+          "description": "string",
+          "category": "string",
+          "severity": "string",
+          "likelihood": "string",
+          "impact": "string",
+          "mitigation_strategy": "string",
+          "contingency_plan": "string",
+          "escalation_trigger": "string"
+        }
+      ],
+      "risk_summary": {
+        "overall_risk_level": "string",
+        "top_risks": "string",
+        "recommendation": "string"
+      },
+      "dependencies": [
+        {
+          "dependency": "string",
+          "owner": "string",
+          "risk_if_delayed": "string",
+          "mitigation": "string"
+        }
+      ]
+    }
+  },
+  "example_response": {
+    "plan_title": "sample string",
+    "feature_summary": "sample string",
+    "technical_implementation": {
+      "architecture_decisions": [
+        {
+          "decision": "sample string",
+          "pattern": "sample string",
+          "justification": "sample string"
+        }
+      ],
+      "component_breakdown": [
+        {
+          "name": "sample string",
+          "description": "sample string",
+          "complexity": "sample string"
+        }
+      ],
+      "api_design": [
+        {
+          "method": "sample string",
+          "path": "sample string",
+          "purpose": "sample string"
+        }
+      ],
+      "data_model": [
+        {
+          "entity": "sample string",
+          "attributes": "sample string",
+          "relationships": "sample string"
+        }
+      ],
+      "integration_points": [
+        {
+          "system": "sample string",
+          "purpose": "sample string",
+          "approach": "sample string"
+        }
+      ],
+      "implementation_sequence": [
+        {
+          "step_number": 0,
+          "title": "sample string",
+          "description": "sample string",
+          "dependencies": "sample string"
+        }
+      ]
+    },
+    "timeline_milestones": {
+      "phases": [
+        {
+          "phase_name": "sample string",
+          "duration_weeks": 0,
+          "key_deliverables": "sample string",
+          "dependencies": "sample string"
+        }
+      ],
+      "sprint_breakdown": [
+        {
+          "sprint_number": 0,
+          "duration_weeks": 0,
+          "goals": "sample string",
+          "deliverables": "sample string"
+        }
+      ],
+      "milestones": [
+        {
+          "milestone_name": "sample string",
+          "target_week": 0,
+          "success_criteria": "sample string",
+          "status": "sample string"
+        }
+      ],
+      "resource_allocation": [
+        {
+          "role": "sample string",
+          "count": 0,
+          "utilization": "sample string",
+          "responsibilities": "sample string"
+        }
+      ],
+      "critical_path": [
+        {
+          "task": "sample string",
+          "duration_weeks": 0,
+          "depends_on": "sample string"
+        }
+      ],
+      "buffer_recommendations": [
+        {
+          "area": "sample string",
+          "risk_level": "sample string",
+          "buffer_weeks": 0,
+          "reason": "sample string"
+        }
+      ]
+    },
+    "risk_management": {
+      "risks": [
+        {
+          "title": "sample string",
+          "description": "sample string",
+          "category": "sample string",
+          "severity": "sample string",
+          "likelihood": "sample string",
+          "impact": "sample string",
+          "mitigation_strategy": "sample string",
+          "contingency_plan": "sample string",
+          "escalation_trigger": "sample string"
+        }
+      ],
+      "risk_summary": {
+        "overall_risk_level": "sample string",
+        "top_risks": "sample string",
+        "recommendation": "sample string"
+      },
+      "dependencies": [
+        {
+          "dependency": "sample string",
+          "owner": "sample string",
+          "risk_if_delayed": "sample string",
+          "mitigation": "sample string"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Feature Brief Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Execution Plan Coordinator",
+      "nodeCategory": "agent",
+      "agent_id": "699738084311691865b2dc10"
+    },
+    {
+      "id": "tech_agent",
+      "type": "Agent",
+      "label": "Technical Implementation Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699737e23081540a889f5037"
+    },
+    {
+      "id": "timeline_agent",
+      "type": "Agent",
+      "label": "Timeline & Milestones Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699737e237d90bb3bde73166"
+    },
+    {
+      "id": "risk_agent",
+      "type": "Agent",
+      "label": "Risk Management Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699737e3d37913f19f485f75"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Execution Plan Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "manager_agent" },
+    { "source": "manager_agent", "target": "tech_agent" },
+    { "source": "manager_agent", "target": "timeline_agent" },
+    { "source": "manager_agent", "target": "risk_agent" },
+    { "source": "tech_agent", "target": "output_node" },
+    { "source": "timeline_agent", "target": "output_node" },
+    { "source": "risk_agent", "target": "output_node" }
+  ]
+}

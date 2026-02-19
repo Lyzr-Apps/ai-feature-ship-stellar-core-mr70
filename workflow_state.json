@@ -1,0 +1,20 @@
+{
+  "agents": {
+    "execution_plan_coordinator": {
+      "agent_id": "699738084311691865b2dc10",
+      "type": "manager"
+    },
+    "technical_implementation_agent": {
+      "agent_id": "699737e23081540a889f5037",
+      "type": "sub-agent"
+    },
+    "timeline_milestones_agent": {
+      "agent_id": "699737e237d90bb3bde73166",
+      "type": "sub-agent"
+    },
+    "risk_management_agent": {
+      "agent_id": "699737e3d37913f19f485f75",
+      "type": "sub-agent"
+    }
+  }
+}
